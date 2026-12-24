@@ -1,0 +1,9 @@
+Model: Customer Next-Month Spending Regression
+Training rows: 13075
+Testing rows: 3000
+Test months: ['2026-06-01', '2026-07-01', '2026-08-01', '2026-09-01', '2026-10-01', '2026-11-01']
+MAE: 7.6593
+RMSE: 11.3200
+R2: 0.0951
+Actual mean spending: 5.5590
+Predicted mean spending: 8.1615

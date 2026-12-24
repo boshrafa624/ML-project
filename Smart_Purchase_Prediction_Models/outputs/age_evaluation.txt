@@ -1,0 +1,7 @@
+Model: Customer Age Regression
+Customers: 500
+Training customers: 400
+Testing customers: 100
+MAE (years): 10.4127
+RMSE (years): 12.7660
+R2: -0.0478
